@@ -1,0 +1,7 @@
+{
+  "name": "Gemini Chat Pro",
+  "description": "A high-performance, aesthetically pleasing chat application powered by Google Gemini 3 Flash, featuring real-time streaming and a modern UI.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
